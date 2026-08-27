@@ -2,55 +2,84 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#05070c" />
   <title>Justin Novikow — Apps</title>
-  <meta name="description" content="iPhone apps by Justin Novikow: Ultra Beep Test, Arc Tunes, and more." />
+  <meta name="description" content="iPhone apps by Justin Novikow: Arc Tunes, Kin Score, TapCount, and Ultra Beep Test." />
   <link rel="canonical" href="https://jnovikow-create.github.io/" />
-  <style>
-    :root { --bg:#05070c; --fg:#f2f7fb; --muted:#8ba0b3; --accent:#22d3ee; --card:rgba(255,255,255,.05); --border:rgba(34,211,238,.18); }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--fg); line-height:1.5; padding:28px 18px 48px; max-width:560px; margin:0 auto; min-height:100vh; }
-    .eyebrow { font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#f97316; margin-bottom:8px; }
-    h1 { font-size:26px; letter-spacing:.02em; margin-bottom:8px; }
-    .lede { color:var(--muted); font-size:15px; margin-bottom:22px; }
-    a { color:var(--accent); }
-    .app { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px 18px; margin:12px 0; }
-    .app strong { display:block; font-size:17px; margin-bottom:4px; }
-    .app span { display:block; font-size:13px; color:var(--muted); }
-    .kicker { font-size:10px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#f97316; margin-bottom:6px; }
-    .links { margin-top:10px; font-size:13px; }
-    .links a { margin-right:14px; }
-    footer { margin-top:28px; padding-top:14px; border-top:1px solid var(--border); color:var(--muted); font-size:12px; }
-    footer a { color:var(--muted); }
-  </style>
+  <link rel="icon" href="icons/arc-tunes.png" type="image/png" />
+  <link rel="apple-touch-icon" href="icons/arc-tunes.png" />
+  <meta property="og:title" content="Justin Novikow — Apps" />
+  <meta property="og:description" content="iPhone apps for coaches, PE, and play. Arc Tunes, Kin Score, TapCount, Ultra Beep Test." />
+  <meta property="og:url" content="https://jnovikow-create.github.io/" />
+  <meta property="og:image" content="https://jnovikow-create.github.io/icons/arc-tunes.png" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <p class="eyebrow">Developer</p>
   <h1>Justin Novikow</h1>
   <p class="lede">iPhone apps for coaches, PE, and play. No account required.</p>
 
-  <div class="app">
-    <span class="kicker">Health &amp; Fitness</span>
-    <strong>Ultra Beep Test</strong>
-    <span>Live beep / PACER / Yo-Yo for whole squads. Tap athletes out, voice stages, CSV export.</span>
-    <p class="links">
-      <a href="https://apps.apple.com/app/ultra-beep-test/id6798421737">App Store</a>
-      <a href="https://jnovikow-create.github.io/ultrabeeptest/">Site</a>
-      <a href="https://jnovikow-create.github.io/ultrabeeptest/support.html">Support</a>
-      <a href="https://jnovikow-create.github.io/ultrabeeptest/privacy.html">Privacy</a>
-    </p>
-  </div>
+  <div class="grid">
+    <article class="app app-arc">
+      <img class="app-icon" src="icons/arc-tunes.png" width="192" height="192" alt="Arc Tunes icon" />
+      <div class="app-body">
+        <span class="kicker">Games</span>
+        <strong>Arc Tunes</strong>
+        <span class="blurb">One-tap rhythm game. Original music, campaigns, Endless mode.</span>
+      </div>
+      <p class="links">
+        <a href="https://apps.apple.com/app/arc-tunes-rhythm-game/id6795965982">App Store</a>
+        <a href="https://jnovikow-create.github.io/arctunes/">Site</a>
+        <a href="https://jnovikow-create.github.io/arctunes/support.html">Support</a>
+        <a href="https://jnovikow-create.github.io/arctunes/privacy.html">Privacy</a>
+      </p>
+    </article>
 
-  <div class="app">
-    <span class="kicker">Games</span>
-    <strong>Arc Tunes</strong>
-    <span>One-tap rhythm game. Original music, campaigns, Endless mode.</span>
-    <p class="links">
-      <a href="https://apps.apple.com/app/arc-tunes-rhythm-game/id6795965982">App Store</a>
-      <a href="https://jnovikow-create.github.io/arctunes/">Site</a>
-      <a href="https://jnovikow-create.github.io/arctunes/support.html">Support</a>
-      <a href="https://jnovikow-create.github.io/arctunes/privacy.html">Privacy</a>
-    </p>
+    <article class="app app-kin">
+      <img class="app-icon" src="icons/kin-score.png" width="192" height="192" alt="Kin Score icon" />
+      <div class="app-body">
+        <span class="kicker">Sports · PE</span>
+        <strong>Kin Score</strong>
+        <span class="blurb">Courtside Kin-Ball and Omnikin scoring. One-tap FAULT, periods, timer.</span>
+      </div>
+      <p class="links">
+        <a href="https://apps.apple.com/app/kin-score/id6800973269">App Store</a>
+        <a href="https://jnovikow-create.github.io/kinscore/">Site</a>
+        <a href="https://jnovikow-create.github.io/kinscore/support.html">Support</a>
+        <a href="https://jnovikow-create.github.io/kinscore/privacy.html">Privacy</a>
+      </p>
+    </article>
+
+    <article class="app app-tap">
+      <img class="app-icon" src="icons/tapcount.png" width="192" height="192" alt="TapCount icon" />
+      <div class="app-body">
+        <span class="kicker">Health &amp; Fitness</span>
+        <strong>TapCount</strong>
+        <span class="blurb">Full-screen tap counter for shuttles, reps, and goals. Beeps, themes, history.</span>
+      </div>
+      <p class="links">
+        <span class="soon">Coming soon</span>
+        <a href="https://jnovikow-create.github.io/tapcount/">Site</a>
+        <a href="https://jnovikow-create.github.io/tapcount/support.html">Support</a>
+        <a href="https://jnovikow-create.github.io/tapcount/privacy.html">Privacy</a>
+      </p>
+    </article>
+
+    <article class="app app-beep">
+      <img class="app-icon" src="icons/ultra-beep-test.png" width="192" height="192" alt="Ultra Beep Test icon" />
+      <div class="app-body">
+        <span class="kicker">Health &amp; Fitness</span>
+        <strong>Ultra Beep Test</strong>
+        <span class="blurb">Live beep / PACER / Yo-Yo for whole squads. Tap athletes out, voice stages, CSV.</span>
+      </div>
+      <p class="links">
+        <a href="https://apps.apple.com/app/ultra-beep-test/id6798421737">App Store</a>
+        <a href="https://jnovikow-create.github.io/ultrabeeptest/">Site</a>
+        <a href="https://jnovikow-create.github.io/ultrabeeptest/support.html">Support</a>
+        <a href="https://jnovikow-create.github.io/ultrabeeptest/privacy.html">Privacy</a>
+      </p>
+    </article>
   </div>
 
   <footer>
